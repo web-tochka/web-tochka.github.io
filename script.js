@@ -70,7 +70,7 @@
   var hero = document.querySelector('.hero');
   var mx = 0, my = 0, tx = 0, ty = 0, sy = window.scrollY || 0, cy = sy;
 
-  if (hero && wins.length) {
+  if (hero && wins.length && window.innerWidth > 960) {
     hero.addEventListener('mousemove', function (e) {
       var r = hero.getBoundingClientRect();
       tx = ((e.clientX - r.left) / r.width - 0.5) * 2;

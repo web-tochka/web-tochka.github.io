@@ -299,3 +299,8 @@ section { padding: 68px 0; border-bottom: 1px solid var(--line); }
   .format-grid, .inputs-two { grid-template-columns: 1fr; }
   .polaroid-frame { transform: none; }
 }
+@media (max-width: 560px) {
+  .nav-links { display: none; }
+  .studio-stage, .form-card, .price-summary-panel { padding: 20px; }
+  .cake-preview { width: 250px; height: 250px; }
+}

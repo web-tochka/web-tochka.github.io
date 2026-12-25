@@ -10,7 +10,7 @@
     .t-calc { grid-column:span 7; }
     .t-res { grid-column:span 5; background:linear-gradient(160deg,#0f172a,#1e293b); color:#fff; display:flex; flex-direction:column; justify-content:space-between; }
     .t-full { grid-column:span 12; }
-    @media(max-width:768px){ .t-main,.t-side,.t-stat,.t-calc,.t-res{grid-column:span 12;} }
+    @media(max-width:768px){ .t-main,.t-hero,.t-side,.t-stat,.t-calc,.t-res{grid-column:span 12;} }
     .badge { display:inline-flex; align-items:center; gap:6px; background:#fff1eb; color:var(--accent); font-weight:700; font-size:12px; padding:5px 12px; border-radius:99px; width:fit-content; margin-bottom:14px; }
     h1 { font-size:clamp(26px,4vw,36px); font-weight:800; line-height:1.15; letter-spacing:-0.5px; margin-bottom:10px; }
     .lead { color:var(--muted); font-size:15px; max-width:520px; }
@@ -32,3 +32,8 @@
     input[type="text"], textarea { width:100%; padding:12px; border:1px solid var(--border); border-radius:10px; font-size:14px; margin-bottom:10px; }
     .foot { text-align:center; padding:20px; font-size:12px; color:var(--muted); }
     .foot a { color:var(--dark); font-weight:700; text-decoration:none; }
+@media (max-width: 560px) {
+  .btn-grid { grid-template-columns: 1fr; }
+  .t-hero, .t-side, .t-calc, .t-res, .t-stat { padding: 20px; }
+  .sum { font-size: 32px; }
+}

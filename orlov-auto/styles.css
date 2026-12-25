@@ -29,3 +29,10 @@
     input[type="text"], textarea { width:100%; padding:13px; border:1px solid var(--border); border-radius:12px; background:var(--bg); color:var(--text); font-size:14px; margin-bottom:10px; }
     .foot { text-align:center; font-size:12px; color:var(--muted); padding:16px; }
     .foot a { color:var(--yellow); text-decoration:none; font-weight:700; }
+@media (max-width: 560px) {
+  body { padding: 10px; }
+  .hero, .panel { padding: 20px 16px; }
+  .seg-tabs, .issue-grid { grid-template-columns: 1fr; }
+  .result-strip { flex-direction: column; align-items: stretch; }
+  .btn-go { width: 100%; text-align: center; }
+}
