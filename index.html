@@ -3,137 +3,408 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>web-tochka — сайт-визитка за 49 ₽ под ключ</title>
-  <meta name="description" content="Соберу индивидуальный современный сайт-визитку за 49 ₽ под ключ. Вечная ссылка, 0 ₽ за хранение, оплата только после того, как увидите готовый сайт.">
+  <title>web-tochka — Персональный лендинг за 49 ₽ под ключ без подписок и предоплаты</title>
+  <meta name="description" content="Соберу дизайнерский сайт-визитку с калькулятором, квизом и заявками в Telegram за 49 ₽. 0 ₽ за хранение, сборка за 24 часа, оплата только после просмотра готовой ссылки. Санкт-Петербург.">
   <meta name="geo.region" content="RU-SPE">
   <meta name="geo.placename" content="Санкт-Петербург">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="web-tochka — сайт-визитка за 49 ₽">
-  <meta property="og:description" content="Индивидуальный дизайн под вашу нишу. Оплата только после результата.">
-  <meta property="og:url" content="https://web-tochka.github.io/">
+  <meta property="og:title" content="web-tochka — Дизайнерский лендинг за 49 ₽ без предоплаты">
+  <meta property="og:description" content="Уникальный сайт под вашу профессию с живым калькулятором и красивой ссылкой для Telegram, ВК и Авито. Оплата 49 ₽ — только после готового результата.">
+  <meta property="og:url" content="https://github.io">
+  <meta property="og:image" content="https://github.io">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfessionalService","name":"web-tochka","description":"Создание быстрых персональных сайтов-визиток с калькуляторами и квизами от 49 рублей.","areaServed":"RU-SPE","price
-Range":"49-499 RUB"}
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "web-tochka — разработка персональных лендингов и сайтов-визиток от 49 ₽",
+    "description": "Индивидуальная вёрстка сайтов-визиток с интерактивными калькуляторами, квизами записи и приёмом заявок в Telegram без ежемесячной абонентской платы.",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "web-tochka",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Санкт-Петербург",
+        "addressRegion": "Санкт-Петербург",
+        "addressCountry": "RU"
+      },
+      "priceRange": "49–499 RUB"
+    },
+    "areaServed": ["Санкт-Петербург", "Россия"],
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "RUB",
+      "price": "49",
+      "availability": "https://schema.org"
+    }
+  }
   </script>
 </head>
 <body>
-  <header class="top">
-    <a class="logo" href="/">web<span>·</span>tochka</a>
-    <nav>
-      <a href="#cases">Кейсы</a>
-      <a href="#builder">Собрать</a>
-      <a href="#order" class="nav-cta">Заказать</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="web-tochka на главную">
+        <span class="brand-dot"></span>
+        <span>web<em>·</em>tochka</span>
+      </a>
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <a href="#smm">Зачем сайт в 2026</a>
+        <a href="#cases">4 живых кейса</a>
+        <a href="#builder">Калькулятор сборки</a>
+        <a href="#order">Без предоплаты</a>
+      </nav>
+      <a href="#builder" class="btn btn-dark btn-sm">Рассчитать за 15 сек</a>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">Сайт-визитка под ключ</span>
-        <h1>Готовый сайт за <em>49 ₽</em><br>без подписок и предоплаты</h1>
-        <p>Собираю индивидуальный лендинг под вашу профессию: дизайн, калькулятор, квиз, заявки. Сначала показываю рабочую ссылку — оплата только если нравится.</p>
-        <div class="hero-actions">
-          <a href="#builder" class="btn">Собрать свою цену →</a>
-          <a href="#cases" class="btn-ghost">Смотреть кейсы</a>
-        </div>
-        <ul class="hero-facts">
-          <li><b>0 ₽</b> за хранение</li>
-          <li><b>24 ч</b> на сборку</li>
-          <li><b>49 ₽</b> старт</li>
-        </ul>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-card a1"><span>Bento</span><b>Электрик</b></div>
-        <div class="art-card a2"><span>Editorial</span><b>Маникюр</b></div>
-        <div class="art-card a3"><span>Dark</span><b>Автоэлектрик</b></div>
-      </div>
-    </section>
+  <main id="top">
+    <section class="hero-section">
+      <div class="parallax-orb orb-1" data-parallax="0.14" aria-hidden="true"></div>
+      <div class="parallax-orb orb-2" data-parallax="-0.1" aria-hidden="true"></div>
 
-    <section id="cases" class="cases">
-      <div class="sec-head">
-        <h2>Четыре ниши — четыре разных стиля</h2>
-        <p class="sec-sub">Никаких одинаковых клонов: откройте каждый проект и посмотрите, как по-разному устроены сетка и калькуляторы.</p>
-      </div>
-      <div class="grid3">
-        <a class="c-card" href="./smirnov-electro/">
-          <div class="c-top b1"><span class="c-tag">Bento + ползунки</span><h3>Алексей Смирнов</h3><p>Инженер-электрик • СПб</p></div>
-          <div class="c-body"><p>Асимметричные плитки, ползунки расчёта точек и модулей в щите, выбор материала стен.</p><span class="c-link">Открыть сайт →</span></div>
-        </a>
-        <a class="c-card" href="./volkova-nails/">
-          <div class="c-top b2"><span class="c-tag">Editorial + квиз</span><h3>Анна Волкова</h3><p>Мастер маникюра • Петроградская</p></div>
-          <div class="c-body"><p>Мягкая журнальная эстетика и трёхшаговый квиз записи: комплекс, дизайн, окошко.</p><span class="c-link">Открыть сайт →</span></div>
-        </a>
-        <a class="c-card" href="./orlov-auto/">
-          <div class="c-top b3"><span class="c-tag">Dark Mode + селектор</span><h3>Максим Орлов</h3><p>Выездной автоэлектрик 24/7</p></div>
-          <div class="c-body"><p>Контрастный ночной интерфейс, переключатель 12V/24V и мгновенный расчёт выезда.</p><span class="c-link">Открыть сайт →</span></div>
-        </a>
-        <a class="c-card" href="./tort-pechat/">
-          <div class="c-top b4"><span class="c-tag">Live-макет + 14 вкусов</span><h3>Торт с детскими фото</h3><p>Сахарная печать • Купчино, СПб</p></div>
-          <div class="c-body"><p>Конструктор с живой надписью на креме, режимом коллажа, атласом 14 начинок и расчётом веса.</p><span class="c-link">Открыть сайт →</span></div>
-        </a>
-      </div>
-    </section>
-
-    <section id="builder" class="builder">
-      <div class="sec-head">
-        <h2>Соберите свою сборку</h2>
-        <p class="sec-sub">База 49 ₽ — готовый одностраничник. Доп. экраны и модули — по 49 ₽. Потолок сборки без домена и хостинга — 499 ₽.</p>
-      </div>
-      <div class="builder-wrap">
-        <div class="b-col">
-          <div class="b-row">
-            <div><b>Базовый сайт</b><span>Один экран, адаптив, OpenGraph, Schema.org</span></div>
-            <div class="b-price">49 ₽</div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="utp-pill">
+            <span class="pulse-dot"></span>
+            Сначала готовая ссылка · Оплата 49 ₽ только после просмотра
           </div>
-          <div class="b-row">
-            <div><b>Дополнительные экраны</b><span>До 3 экранов по 49 ₽ каждый</span></div>
-            <div class="b-counter">
-              <button type="button" data-act="scr-" aria-label="минус">−</button>
-              <span id="scr-count">0</span>
-              <button type="button" data-act="scr+" aria-label="плюс">+</button>
+          <h1>Сайт с характером <em>за 49 ₽</em>, который продаёт за вас 24/7</h1>
+          <p class="hero-lead">Создаём индивидуальные лендинги для мастеров, экспертов и локального бизнеса. Вместо скучного прайса в переписке — одна красивая ссылка для Telegram, ВК и Авито с живым калькулятором, превью и заявками.</p>
+
+          <div class="hero-actions">
+            <a href="#builder" class="btn btn-primary">Собрать свой сайт от 49 ₽ →</a>
+            <a href="#cases" class="btn btn-ghost">Покликать живые примеры</a>
+          </div>
+
+          <div class="metrics-bar">
+            <div class="metric-item">
+              <strong>49 ₽</strong>
+              <span>старт за готовый одностраничник</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>0 ₽/мес</strong>
+              <span>вечное хранение без подписок</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>24 часа</strong>
+              <span>от вашей заявки до рабочей ссылки</span>
             </div>
           </div>
-          <div class="b-row b-modules">
-            <b>Модули по 49 ₽</b>
-            <label><input type="checkbox" data-mod="calc"> Сложный калькулятор для клиентов</label>
-            <label><input type="checkbox" data-mod="quiz"> Квиз записи</label>
-            <label><input type="checkbox" data-mod="reviews"> Отзывы</label>
-            <label><input type="checkbox" data-mod="tg"> Заявки в Telegram</label>
-          </div>
-          <div class="b-row b-upsell">
-            <div><b>Личный домен .ru + хостинг под ключ</b><span>Отдельная услуга вебмастера</span></div>
-            <div class="b-price">от 490 ₽</div>
-          </div>
         </div>
-        <div class="b-total">
-          <span>Итого за сборку</span>
-          <div id="total">49 ₽</div>
-          <p id="total-note">Без домена и хостинга</p>
-          <a href="#order" class="btn">Оформить заказ →</a>
+
+        <div class="parallax-stage" id="parallaxStage" aria-label="Примеры реализованных сайтов">
+          <a href="./tort-pechat/" class="float-window win-cake" data-depth="18">
+            <div class="win-bar"><span></span><span></span><span></span><small>tort-pechat</small></div>
+            <div class="win-body">
+              <span class="win-tag warm">Live-макет + 14 начинок</span>
+              <strong>Торт с детскими фото</strong>
+              <p>Надпись прямо на креме, коллаж и расчёт веса · Купчино</p>
+            </div>
+          </a>
+
+          <a href="./volkova-nails/" class="float-window win-nails" data-depth="-14">
+            <div class="win-bar"><span></span><span></span><span></span><small>volkova-nails</small></div>
+            <div class="win-body">
+              <span class="win-tag rose">Editorial + 3-шаговый квиз</span>
+              <strong>Анна Волкова · Маникюр</strong>
+              <p>Журнальная эстетика и запись в окно · Петроградская</p>
+            </div>
+          </a>
+
+          <a href="./smirnov-electro/" class="float-window win-electro" data-depth="12">
+            <div class="win-bar"><span></span><span></span><span></span><small>smirnov-electro</small></div>
+            <div class="win-body">
+              <span class="win-tag blue">Bento + ползунки сметы</span>
+              <strong>Алексей Смирнов · Электрик</strong>
+              <p>Мгновенный расчёт точек и модулей щита · СПб</p>
+            </div>
+          </a>
+
+          <a href="./orlov-auto/" class="float-window win-auto" data-depth="-18">
+            <div class="win-bar"><span></span><span></span><span></span><small>orlov-auto</small></div>
+            <div class="win-body">
+              <span class="win-tag emerald">Dark Mode + 12V / 24V</span>
+              <strong>Максим Орлов · Автоэлектрик</strong>
+              <p>Ночной экран, выбор бортовой сети и выезд 24/7</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="smm" class="smm-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">SMM и конверсия из соцсетей</span>
+            <h2>Одна ссылка в шапке профиля вместо <em>десяти долгих переписок</em></h2>
+          </div>
+          <p class="head-sub">Когда трафик идёт из Telegram, ВК, Авито или Яндекс Карт, клиент решает за 12 секунд — написать вам или уйти к соседу по выдаче.</p>
+        </div>
+
+        <div class="contrast-grid">
+          <article class="contrast-card bad">
+            <span class="state-badge">Без своей точки</span>
+            <h3>Клиент теряется ещё до звонка</h3>
+            <ul class="clean-list">
+              <li>Спрашивает «Сколько стоит?» и пропадает, не дождавшись ответа</li>
+              <li>Листает разрозненные фото на стене без понятной цены и условий</li>
+              <li>Сомневается в частном мастере без упакованного портфолио и адреса</li>
+              <li>Вы платите 900–1 500 ₽ каждый месяц за конструктор даже в тихий сезон</li>
+            </ul>
+          </article>
+
+          <article class="contrast-card good">
+            <span class="state-badge accent">С лендингом web·tochka</span>
+            <h3>Ссылка сама прогревает и считает смету</h3>
+            <ul class="clean-list">
+              <li>Интерактивный калькулятор или живой макет вовлекает с первой секунды</li>
+              <li>В Telegram и ВК открывается аккуратное превью с обложкой и УТП</li>
+              <li>Район, метро, отзывы и условия оплаты сразу снимают страхи клиента</li>
+              <li>Платите 1 раз от 49 ₽ после просмотра готового сайта · 0 ₽ за хранение</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="channels-strip">
+          <div class="channel-pill"><strong>Telegram-канал и личка</strong><span>Закреплённая кнопка с калькулятором услуг</span></div>
+          <div class="channel-pill"><strong>Авито и Яндекс Карты</strong><span>Дополнительное доверие + рейтинг и адрес</span></div>
+          <div class="channel-pill"><strong>ВКонтакте и Нельзяграм</strong><span>Единая посадочная в био вместо скучных мультиссылок</span></div>
+          <div class="channel-pill"><strong>QR на упаковке и визитке</strong><span>Повторные заказы и сарафан в один скан</span></div>
         </div>
       </div>
     </section>
 
-    <section id="order" class="order">
-      <div class="sec-head">
-        <h2>Оформить заказ без предоплаты</h2>
-        <p class="sec-sub">Сначала собираю страницу и даю рабочую ссылку. Оплата 49 ₽ — только если всё нравится.</p>
+    <section id="cases" class="cases-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Портфолио без шаблонов</span>
+            <h2>Четыре ниши — <em>четыре разных характера</em></h2>
+          </div>
+          <p class="head-sub">Под каждую профессию проектируем свою композицию, типографику и интерактив. Откройте любой проект и проверьте вживую.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <a class="case-card theme-cake" href="./tort-pechat/">
+            <div class="case-visual">
+              <div class="mock-cake">
+                <div class="mock-polaroid"></div>
+                <div class="mock-piping">С ДНЁМ РОЖДЕНИЯ!</div>
+              </div>
+              <span class="case-badge">Live-макет + 14 начинок</span>
+            </div>
+            <div class="case-info">
+              <div class="case-meta">Кондитер на заказ · Купчино, СПб</div>
+              <h3>Торт с детскими фото и сахарной печатью</h3>
+              <p>Клиент сам вводит поздравление на креме, включает коллаж из фото, фильтрует 14 вкусов и видит точную цену по весу.</p>
+              <span class="case-cta">Открыть живой сайт →</span>
+            </div>
+          </a>
+
+          <a class="case-card theme-nails" href="./volkova-nails/">
+            <div class="case-visual">
+              <div class="mock-nails">
+                <span class="mock-chip on">Маникюр + гель · 2 200 ₽</span>
+                <span class="mock-chip">Завтра • 11:00</span>
+              </div>
+              <span class="case-badge">Editorial + 3-шаговый квиз</span>
+            </div>
+            <div class="case-info">
+              <div class="case-meta">Бьюти-мастер · Петроградская, СПб</div>
+              <h3>Анна Волкова — эстетический маникюр</h3>
+              <p>Журнальная вёрстка, акценты на стерильности по СанПиН и запись за 30 секунд с автоматическим расчётом визита.</p>
+              <span class="case-cta">Открыть живой сайт →</span>
+            </div>
+          </a>
+
+          <a class="case-card theme-electro" href="./smirnov-electro/">
+            <div class="case-visual">
+              <div class="mock-electro">
+                <div class="mock-bar"><span>Розетки: 12 шт</span><b>7 200 ₽</b></div>
+                <div class="mock-bar"><span>Сборка щита</span><b>4 500 ₽</b></div>
+              </div>
+              <span class="case-badge">Bento + ползунки сметы</span>
+            </div>
+            <div class="case-info">
+              <div class="case-meta">Частный мастер · Санкт-Петербург</div>
+              <h3>Алексей Смирнов — инженер-электрик</h3>
+              <p>Модульная Bento-сетка с ползунками количества точек, выбором материала стен и мгновенной предварительной сметой.</p>
+              <span class="case-cta">Открыть живой сайт →</span>
+            </div>
+          </a>
+
+          <a class="case-card theme-auto" href="./orlov-auto/">
+            <div class="case-visual">
+              <div class="mock-auto">
+                <span class="volt-pill active">12V Легковые</span>
+                <span class="volt-pill">24V Грузовые</span>
+              </div>
+              <span class="case-badge">Dark Mode + выезд 24/7</span>
+            </div>
+            <div class="case-info">
+              <div class="case-meta">Техпомощь на дороге · СПб и КАД</div>
+              <h3>Максим Орлов — выездной автоэлектрик</h3>
+              <p>Контрастный ночной экран, который удобно читать с телефона на трассе, переключатель 12V/24V и расчёт выезда за 10 секунд.</p>
+              <span class="case-cta">Открыть живой сайт →</span>
+            </div>
+          </a>
+        </div>
       </div>
-      <form id="order-form" class="o-form">
-        <label>Ваше имя<input type="text" name="name" required></label>
-        <label>Телефон или Telegram<input type="text" name="contact" required></label>
-        <label>Ниша / профессия<input type="text" name="niche" required></label>
-        <label>Выбранная сборка<textarea name="build" id="build-field" readonly></textarea></label>
-        <button type="submit" class="btn">Отправить заявку →</button>
-        <p class="o-note" id="o-note"></p>
-      </form>
+    </section>
+    <section id="builder" class="builder-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Прозрачный конфигуратор</span>
+            <h2>Соберите свой сайт <em>от 49 ₽</em></h2>
+          </div>
+          <p class="head-sub">База 49 ₽ — готовый одностраничник. Доп. экраны и модули — по 49 ₽. Честный потолок сборки без домена и хостинга — 499 ₽.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="builder-controls">
+            <div class="config-card base-card">
+              <div>
+                <span class="mini-tag">Обязательная основа</span>
+                <h3>Базовый одностраничник под вашу нишу</h3>
+                <p>Индивидуальный дизайн, мобильный адаптив, OpenGraph для красивого превью в Telegram и микроразметка Schema.org.</p>
+              </div>
+              <div class="config-price">49 ₽</div>
+            </div>
+
+            <div class="config-card">
+              <div class="config-row-head">
+                <div>
+                  <h3>Дополнительные экраны</h3>
+                  <p>До 3 секций на выбор (этапы, портфолио, прайс, гео-блок) по 49 ₽</p>
+                </div>
+                <div class="stepper" role="group" aria-label="Количество дополнительных экранов">
+                  <button type="button" data-act="scr-" aria-label="Уменьшить">−</button>
+                  <span id="scr-count">0</span>
+                  <button type="button" data-act="scr+" aria-label="Увеличить">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="config-card">
+              <h3>Интерактивные модули по 49 ₽</h3>
+              <p class="muted-small">Отметьте нужные инструменты — цена пересчитается автоматически</p>
+              <div class="module-pills">
+                <label class="mod-pill">
+                  <input type="checkbox" data-mod="calc">
+                  <span class="mod-check">+</span>
+                  <span>Сложный калькулятор для клиентов</span>
+                </label>
+                <label class="mod-pill">
+                  <input type="checkbox" data-mod="quiz">
+                  <span class="mod-check">+</span>
+                  <span>Квиз записи по шагам</span>
+                </label>
+                <label class="mod-pill">
+                  <input type="checkbox" data-mod="reviews">
+                  <span class="mod-check">+</span>
+                  <span>Блок отзывов и доверия</span>
+                </label>
+                <label class="mod-pill">
+                  <input type="checkbox" data-mod="tg">
+                  <span class="mod-check">+</span>
+                  <span>Заявки сразу в Telegram</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="config-card upsell-card">
+              <div>
+                <span class="mini-tag amber">По желанию</span>
+                <h3>Личный домен .ru + хостинг под ключ</h3>
+                <p>Отдельная услуга вебмастера, если нужен короткий адрес вида <strong>vash-brend.ru</strong> вместо бесплатной ссылки.</p>
+              </div>
+              <div class="config-price">от 490 ₽</div>
+            </div>
+          </div>
+
+          <aside class="builder-sidebar">
+            <div class="total-panel">
+              <div class="total-top">
+                <span>Итого за сборку сайта</span>
+                <div id="total">49 ₽</div>
+                <p id="total-note">Без домена и хостинга · оплата после проверки</p>
+              </div>
+
+              <div class="tg-preview-box" aria-label="Предпросмотр ссылки в Telegram">
+                <span class="tg-label">Так ваша ссылка откроется в Telegram:</span>
+                <div class="tg-card">
+                  <div class="tg-site">web-tochka.github.io</div>
+                  <strong id="tgPreviewTitle">Ваш персональный сайт под ключ</strong>
+                  <p id="tgPreviewDesc">Базовый одностраничник · адаптив · быстрая загрузка</p>
+                </div>
+              </div>
+
+              <a href="#order" class="btn btn-primary full-width">Заказать сборку без предоплаты →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="order-section">
+      <div class="container order-layout">
+        <div class="order-copy">
+          <span class="eyebrow">Нулевой риск для клиента</span>
+          <h2>Сначала показываем <em>рабочий сайт</em> — потом оплата</h2>
+          <p class="hero-lead">Оставьте контакты и пару слов о вашей нише. В течение 24 часов соберём живую страницу и пришлём ссылку в Telegram. Если понравится — переводите сумму сборки, если нет — ничего не должны.</p>
+
+          <div class="guarantee-cards">
+            <div class="g-item">
+              <strong>0 ₽ предоплаты</strong>
+              <span>Вы ничем не рискуете до просмотра готового результата</span>
+            </div>
+            <div class="g-item">
+              <strong>0 ₽ за хранение</strong>
+              <span>Сайт работает на надёжной инфраструктуре без абонентской платы</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="order-form" class="order-form-card">
+          <h3>Заявка на сборку</h3>
+          <label class="field-label">Ваше имя
+            <input type="text" name="name" placeholder="Например, Екатерина" required>
+          </label>
+          <label class="field-label">Телефон или Telegram
+            <input type="text" name="contact" placeholder="@username или +7 999 000-00-00" required>
+          </label>
+          <label class="field-label">Ниша / профессия
+            <input type="text" name="niche" placeholder="Кондитер, репетитор, электрик, студия..." required>
+          </label>
+          <label class="field-label">Выбранная конфигурация
+            <textarea name="build" id="build-field" readonly></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary full-width">Получить макет без предоплаты →</button>
+          <p class="o-note" id="o-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <span>web-tochka © 2026</span>
-    <span>Сайты-визитки от 49 ₽ • СПб</span>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand"><span class="brand-dot"></span><span>web<em>·</em>tochka</span></span>
+        <p>Дизайнерские лендинги от 49 ₽ под ключ · Санкт-Петербург</p>
+      </div>
+      <div class="footer-links">
+        <a href="./tort-pechat/">Торты с фото</a>
+        <a href="./volkova-nails/">Маникюр</a>
+        <a href="./smirnov-electro/">Электрик</a>
+        <a href="./orlov-auto/">Автоэлектрик</a>
+      </div>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
