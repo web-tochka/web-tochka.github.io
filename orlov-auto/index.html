@@ -3,126 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Максим Орлов — Выездной автоэлектрик и автоподбор • СПб 24/7</title>
+  <title>Максим Орлов — Выездной автоэлектрик и диагност 24/7 • СПб и КАД</title>
+  <meta name="description" content="Срочная автопомощь и компьютерная диагностика с выездом по Санкт-Петербургу и КАД за 35 минут. Запуск авто 12/24V, отключение сигнализаций, автоподбор.">
+  <meta name="geo.region" content="RU-SPE">
+  <meta name="geo.placename" content="Санкт-Петербург">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Максим Орлов — Выездной автоэлектрик 24/7 в СПб (приезд за 35 мин)">
+  <meta property="og:description" content="Заведём авто на месте без эвакуатора. Выберите класс авто и поломку для мгновенного расчёта стоимости.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Выездной автоэлектрик Максим Орлов",
+    "address": { "@type": "PostalAddress", "addressLocality": "Санкт-Петербург" },
+    "areaServed": "Санкт-Петербург и КАД",
+    "priceRange": "1500–4500 RUB",
+    "openingHours": "Mo-Su 00:00-23:59"
+  }
+  </script>
   <style>
-    :root { --bg: #0b0f19; --card: #151c2c; --text: #f8fafc; --muted: #94a3b8; --accent: #f59e0b; --accent-hover: #d97706; --border: #263147; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.55; padding: 16px; }
-    .container { max-width: 720px; margin: 0 auto; }
-    .card { background: var(--card); padding: 28px 24px; border-radius: 18px; border: 1px solid var(--border); margin-bottom: 20px; }
-    .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-    .avatar-box { width: 92px; height: 92px; border-radius: 20px; background: rgba(245, 158, 11, 0.12); border: 2px solid var(--accent); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 800; flex-shrink: 0; }
-    .hero-info { flex: 1; min-width: 240px; }
-    .pill { display: inline-block; background: rgba(245, 158, 11, 0.15); color: var(--accent); font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
-    h1 { font-size: 26px; margin-bottom: 4px; }
-    .role { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 10px; }
-    .bio { color: var(--muted); font-size: 15px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .badge { background: #0b0f19; color: var(--text); padding: 6px 12px; border-radius: 8px; font-size: 13px; border: 1px solid var(--border); }
-    h2 { font-size: 20px; margin-bottom: 16px; }
-    .calc-grid { display: grid; gap: 10px; margin-bottom: 16px; }
-    .calc-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; cursor: pointer; transition: 0.15s; background: #0b0f19; }
-    .calc-item:hover { border-color: var(--accent); }
-    .calc-left { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; }
-    .calc-left input { width: 18px; height: 18px; accent-color: var(--accent); }
-    .calc-price { font-weight: 700; color: var(--accent); white-space: nowrap; }
-    .total-bar { background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.3); padding: 14px 18px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 17px; color: #fbbf24; }
-    .review { padding: 14px; background: #0b0f19; border-radius: 12px; margin-bottom: 10px; border: 1px solid var(--border); }
-    .review-head { display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 4px; color: #fbbf24; }
-    .review p { font-size: 14px; color: var(--muted); }
-    .form-group { margin-bottom: 14px; }
-    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; color: var(--muted); }
-    input[type="text"], textarea { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 10px; font-size: 15px; background: #0b0f19; color: var(--text); }
-    button { width: 100%; background: var(--accent); color: #0b0f19; border: none; padding: 14px; border-radius: 10px; font-size: 16px; font-weight: 800; cursor: pointer; transition: 0.2s; }
-    button:hover { background: var(--accent-hover); }
-    .status { margin-top: 12px; font-size: 14px; text-align: center; font-weight: 600; color: #34d399; display: none; }
-    .back-link { display: block; text-align: center; color: var(--muted); font-size: 13px; text-decoration: none; margin: 20px 0; }
+    :root { --bg:#07090e; --panel:#10141f; --panel2:#171d2c; --text:#f8fafc; --muted:#8b95a5; --yellow:#facc15; --red:#ef4444; --border:#222a3d; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    body { background:var(--bg); color:var(--text); padding:16px; line-height:1.5; }
+    .wrap { max-width:820px; margin:0 auto; }
+    .top-bar { display:flex; justify-content:space-between; align-items:center; background:var(--panel); border:1px solid var(--border); padding:14px 20px; border-radius:16px; margin-bottom:16px; flex-wrap:wrap; gap:10px; }
+    .live { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:#4ade80; }
+    .pulse { width:9px; height:9px; background:#22c55e; border-radius:50%; box-shadow:0 0 10px #22c55e; }
+    .hero { background:linear-gradient(145deg,#131927,#0b0f19); border:1px solid var(--border); border-radius:22px; padding:30px 24px; margin-bottom:16px; position:relative; overflow:hidden; }
+    .hero::after { content:"24/7"; position:absolute; right:20px; top:16px; font-size:54px; font-weight:900; color:rgba(250,204,21,0.06); pointer-events:none; }
+    h1 { font-size:clamp(26px,4.5vw,38px); font-weight:900; line-height:1.15; margin-bottom:10px; letter-spacing:-0.5px; }
+    h1 span { color:var(--yellow); }
+    .sub { color:var(--muted); font-size:15px; max-width:580px; margin-bottom:20px; }
+    .specs { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; }
+    .spec { background:rgba(255,255,255,0.03); border:1px solid var(--border); padding:12px 14px; border-radius:12px; font-size:13px; }
+    .spec b { display:block; color:var(--yellow); font-size:15px; margin-bottom:2px; }
+    .panel { background:var(--panel); border:1px solid var(--border); border-radius:22px; padding:24px; margin-bottom:16px; }
+    h2 { font-size:20px; font-weight:800; margin-bottom:14px; }
+    .seg-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:18px; }
+    .seg { background:var(--bg); border:1px solid var(--border); padding:12px 8px; border-radius:12px; text-align:center; cursor:pointer; font-size:13px; font-weight:700; color:var(--muted); transition:.15s; }
+    .seg.active { background:var(--yellow); color:#07090e; border-color:var(--yellow); }
+    .issue-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-bottom:18px; }
+    .issue { background:var(--bg); border:1px solid var(--border); padding:14px; border-radius:12px; cursor:pointer; transition:.15s; }
+    .issue.active { border-color:var(--yellow); background:rgba(250,204,21,0.07); }
+    .issue strong { display:block; font-size:14px; margin-bottom:3px; }
+    .issue span { font-size:12px; color:var(--muted); }
+    .result-strip { background:var(--panel2); border:1px solid rgba(250,204,21,0.3); border-radius:14px; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .res-price { font-size:32px; font-weight:900; color:var(--yellow); }
+    .btn-go { background:var(--yellow); color:#07090e; border:none; padding:14px 24px; border-radius:12px; font-size:15px; font-weight:800; cursor:pointer; }
+    input[type="text"], textarea { width:100%; padding:13px; border:1px solid var(--border); border-radius:12px; background:var(--bg); color:var(--text); font-size:14px; margin-bottom:10px; }
+    .foot { text-align:center; font-size:12px; color:var(--muted); padding:16px; }
+    .foot a { color:var(--yellow); text-decoration:none; font-weight:700; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="card">
-      <div class="hero">
-        <div class="avatar-box">МО</div>
-        <div class="hero-info">
-          <div class="pill">Круглосуточный выезд • СПб и КАД</div>
-          <h1>Максим Орлов</h1>
-          <div class="role">Выездной автоэлектрик и диагност • Опыт 12 лет</div>
-          <p class="bio">Решаю проблемы с запуском авто на месте без эвакуатора. Дилерские сканеры Launch X431, осциллограф, толщиномер Etari. Оплата только после запуска двигателя или точного диагноза.</p>
-        </div>
-      </div>
-      <div class="badges">
-        <div class="badge">Приезд за 45 минут</div>
-        <div class="badge">Легковые и грузовые 12/24V</div>
-        <div class="badge">Без эвакуатора</div>
+  <div class="wrap">
+    <div class="top-bar">
+      <div class="live"><span class="pulse"></span> Экипаж на дежурстве • СПб и КАД</div>
+      <div style="font-size:13px;color:var(--muted);">Приезд на место за 30–40 минут</div>
+    </div>
+
+    <div class="hero">
+      <h1>Выездной автоэлектрик <span>Максим Орлов</span></h1>
+      <p class="sub">Заведём автомобиль на месте без эвакуатора. Дилерские сканеры Launch X431, осциллограф, профессиональные бустеры 12/24V. Оплата только после запуска или точного диагноза.</p>
+      <div class="specs">
+        <div class="spec"><b>12 лет</b>Опыта с иномарками и РФ-авто</div>
+        <div class="spec"><b>12V / 24V</b>Легковые, джипы и грузовики</div>
+        <div class="spec"><b>0 ₽ за выезд</b>При выполнении ремонта на месте</div>
       </div>
     </div>
 
-    <div class="card">
-      <h2>Расчёт стоимости выезда</h2>
-      <div class="calc-grid" id="calcList">
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="2000"> Компьютерная диагностика всех блоков с выездом</span><span class="calc-price">2 000 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="1500"> Прикурить авто / бустер 12V–24V</span><span class="calc-price">1 500 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="3000"> Отключение заблокированной сигнализации / метки</span><span class="calc-price">3 000 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="2500"> Замена датчика коленвала / бензонасоса на месте</span><span class="calc-price">2 500 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="3500"> Комплексная проверка авто перед покупкой</span><span class="calc-price">3 500 ₽</span></label>
+    <div class="panel">
+      <h2>1. Выберите тип транспорта</h2>
+      <div class="seg-tabs" id="carTabs">
+        <div class="seg active" data-mult="1">Легковой (12V)</div>
+        <div class="seg" data-mult="1.2">Кроссовер / Джип</div>
+        <div class="seg" data-mult="1.5">Грузовой / Спецтехника (24V)</div>
       </div>
-      <div class="total-bar">
-        <span>Ориентировочная стоимость:</span>
-        <span id="totalSum">0 ₽</span>
+
+      <h2>2. Что случилось с машиной?</h2>
+      <div class="issue-grid" id="issueGrid">
+        <div class="issue active" data-base="1500"><strong>Сел аккумулятор (Прикурить)</strong><span>Запуск пусковым устройством + проверка генератора</span></div>
+        <div class="issue" data-base="2200"><strong>Компьютерная диагностика</strong><span>Чтение всех блоков, сброс ошибок, поиск обрыва</span></div>
+        <div class="issue" data-base="3000"><strong>Заблокировалась сигнализация</strong><span>Аварийное отключение метки / иммобилайзера</span></div>
+        <div class="issue" data-base="3500"><strong>Выездная проверка перед покупкой</strong><span>Эндоскоп, толщиномер, проверка пробега по блокам</span></div>
+      </div>
+
+      <div class="result-strip">
+        <div>
+          <div style="font-size:12px;color:var(--muted);">Точная стоимость выезда и работы:</div>
+          <div class="res-price" id="autoPrice">1 500 ₽</div>
+        </div>
+        <button type="button" class="btn-go" onclick="fillAutoOrder()">Вызвать экипаж по этой цене</button>
       </div>
     </div>
 
-    <div class="card">
-      <h2>Отзывы автовладельцев</h2>
-      <div class="review">
-        <div class="review-head"><span>Артём В. (BMW X3)</span><span>★★★★★</span></div>
-        <p>Заглох на парковке у Меги Дыбенко, стартер крутил вхолостую. Максим приехал через 35 минут, вычислил сгоревшее реле бензонасоса и завёл машину. Сэкономил мне 6 тысяч на эвакуаторе.</p>
-      </div>
-      <div class="review">
-        <div class="review-head"><span>Николай П. (Kia Sportage)</span><span>★★★★★</span></div>
-        <p>Заказывал выездную проверку перед покупкой. Нашёл скрученный пробег на 90 тыс. км по блоку АКПП и крашеное крыло. Отбил стоимость услуги в 20 раз!</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Срочный вызов мастера</h2>
-      <form id="orderForm">
-        <div class="form-group">
-          <label>Ваше имя</label>
-          <input type="text" placeholder="Например, Сергей" required>
-        </div>
-        <div class="form-group">
-          <label>Телефон</label>
-          <input type="text" placeholder="+7 (999) 000-00-00" required>
-        </div>
-        <div class="form-group">
-          <label>Марка авто, симптом и адрес</label>
-          <textarea rows="2" placeholder="Kia Rio, не крутит стартер, м. Комендантский проспект"></textarea>
-        </div>
-        <button type="submit">Вызвать автоэлектрика</button>
-        <div class="status" id="statusMsg">Заявка принята! Перезвоню в течение 3 минут.</div>
+    <div class="panel" id="order">
+      <h2>Срочный вызов к автомобилю</h2>
+      <form id="autoForm">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="text" placeholder="Номер телефона для связи" required>
+        <textarea id="autoTask" rows="2" placeholder="Марка авто и адрес / ближайшая станция метро"></textarea>
+        <button type="submit" class="btn-go" style="width:100%;">Отправить координаты мастеру</button>
+        <div id="okAuto" style="display:none;margin-top:10px;color:#4ade80;font-weight:700;text-align:center;">Заявка принята! Перезваниваю в течение 2 минут.</div>
       </form>
     </div>
 
-    <a href="../" class="back-link">Сайт сделан на Web-Точка за 99 ₽</a>
+    <div class="foot">Создано на <a href="../">Web-Точка</a> • Сайты для автоуслуг и мастеров от 49 ₽</div>
   </div>
 
   <script>
-    const checkboxes = document.querySelectorAll('#calcList input[type="checkbox"]');
-    const totalEl = document.getElementById('totalSum');
-    checkboxes.forEach(cb => cb.addEventListener('change', () => {
-      let sum = 0;
-      checkboxes.forEach(item => { if (item.checked) sum += Number(item.value); });
-      totalEl.textContent = sum.toLocaleString('ru-RU') + ' ₽';
+    let mult=1, base=1500, carName='Легковой (12V)', issueName='Сел аккумулятор (Прикурить)';
+    function updAuto(){
+      const res=Math.round((base*mult)/100)*100;
+      document.getElementById('autoPrice').textContent=res.toLocaleString('ru-RU')+' ₽';
+    }
+    document.querySelectorAll('#carTabs .seg').forEach(t=>t.addEventListener('click',()=>{
+      document.querySelectorAll('#carTabs .seg').forEach(x=>x.classList.remove('active'));
+      t.classList.add('active'); mult=+t.dataset.mult; carName=t.textContent; updAuto();
     }));
-
-    document.getElementById("orderForm").addEventListener("submit", function(e) {
-      e.preventDefault();
-      document.getElementById("statusMsg").style.display = "block";
-      this.reset();
-      totalEl.textContent = '0 ₽';
-    });
+    document.querySelectorAll('#issueGrid .issue').forEach(el=>el.addEventListener('click',()=>{
+      document.querySelectorAll('#issueGrid .issue').forEach(x=>x.classList.remove('active'));
+      el.classList.add('active'); base=+el.dataset.base; issueName=el.querySelector('strong').textContent; updAuto();
+    }));
+    function fillAutoOrder(){
+      document.getElementById('autoTask').value=`Транспорт: ${carName} | Задача: ${issueName} | Расчёт: ${document.getElementById('autoPrice').textContent} | Адрес: `;
+      document.getElementById('order').scrollIntoView({behavior:'smooth'});
+    }
+    document.getElementById('autoForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('okAuto').style.display='block';e.target.reset();});
   </script>
 </body>
 </html>

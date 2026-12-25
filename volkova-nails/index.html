@@ -3,141 +3,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Анна Волкова — Мастер маникюра и Smart-педикюра • м. Петроградская</title>
+  <title>Анна Волкова — Эстетический маникюр и Smart-педикюр • Петроградская, СПб</title>
+  <meta name="description" content="Приватный кабинет маникюра в 4 минутах от м. Петроградская. Стерилизация по СанПиН, японский маникюр, укрепление гелем. Онлайн-запись за 30 секунд.">
+  <meta name="geo.region" content="RU-SPE">
+  <meta name="geo.placename" content="Санкт-Петербург, м. Петроградская">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Анна Волкова — Мастер маникюра • м. Петроградская (СПб)">
+  <meta property="og:description" content="Безупречный маникюр с гарантией носки 14 дней. Соберите свой комплекс и выберите окошко онлайн.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Кабинет маникюра Анны Волковой",
+    "address": { "@type": "PostalAddress", "addressLocality": "Санкт-Петербург", "streetAddress": "Большой проспект П.С., м. Петроградская" },
+    "priceRange": "1200–3500 RUB",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "64" }
+  }
+  </script>
   <style>
-    :root { --bg: #fdf2f8; --card: #ffffff; --text: #1f2937; --muted: #6b7280; --accent: #db2777; --accent-hover: #be185d; --border: #fce7f3; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.55; padding: 16px; }
-    .container { max-width: 720px; margin: 0 auto; }
-    .card { background: var(--card); padding: 28px 24px; border-radius: 22px; box-shadow: 0 4px 24px rgba(219, 39, 119, 0.06); margin-bottom: 20px; border: 1px solid var(--border); }
-    .hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-    .avatar-box { width: 92px; height: 92px; border-radius: 24px; background: linear-gradient(135deg, #f472b6, #db2777); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 800; flex-shrink: 0; }
-    .hero-info { flex: 1; min-width: 240px; }
-    .pill { display: inline-block; background: #fce7f3; color: var(--accent); font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 8px; }
-    h1 { font-size: 26px; margin-bottom: 4px; }
-    .role { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 10px; }
-    .bio { color: var(--muted); font-size: 15px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .badge { background: #fdf2f8; color: var(--accent); padding: 6px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; }
-    h2 { font-size: 20px; margin-bottom: 16px; }
-    .calc-grid { display: grid; gap: 10px; margin-bottom: 16px; }
-    .calc-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border: 1px solid var(--border); border-radius: 14px; cursor: pointer; transition: 0.15s; }
-    .calc-item:hover { border-color: var(--accent); background: #fdf2f8; }
-    .calc-left { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; }
-    .calc-left input { width: 18px; height: 18px; accent-color: var(--accent); }
-    .calc-price { font-weight: 700; color: var(--accent); white-space: nowrap; }
-    .total-bar { background: #fce7f3; padding: 14px 18px; border-radius: 14px; display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 17px; color: #831843; }
-    .works-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
-    .work-card { border-radius: 16px; padding: 20px 16px; color: #fff; min-height: 140px; display: flex; flex-direction: column; justify-content: flex-end; }
-    .w1 { background: linear-gradient(135deg, #fb7185, #e11d48); }
-    .w2 { background: linear-gradient(135deg, #c084fc, #9333ea); }
-    .w3 { background: linear-gradient(135deg, #f472b6, #db2777); }
-    .work-card strong { font-size: 15px; display: block; margin-bottom: 4px; }
-    .work-card span { font-size: 13px; opacity: 0.9; }
-    .review { padding: 14px; background: #fdf2f8; border-radius: 14px; margin-bottom: 10px; }
-    .review-head { display: flex; justify-content: space-between; font-size: 14px; font-weight: 700; margin-bottom: 4px; color: #831843; }
-    .review p { font-size: 14px; color: var(--muted); }
-    .form-group { margin-bottom: 14px; }
-    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
-    input[type="text"], textarea { width: 100%; padding: 12px; border: 1px solid #fbcfe8; border-radius: 12px; font-size: 15px; background: #fff; }
-    button { width: 100%; background: var(--accent); color: #fff; border: none; padding: 14px; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; transition: 0.2s; }
-    button:hover { background: var(--accent-hover); }
-    .status { margin-top: 12px; font-size: 14px; text-align: center; font-weight: 600; color: #16a34a; display: none; }
-    .back-link { display: block; text-align: center; color: var(--muted); font-size: 13px; text-decoration: none; margin: 20px 0; }
+    :root { --bg:#faf6f2; --card:#ffffff; --ink:#231f20; --muted:#786f6a; --accent:#b56576; --accent-dark:#8e4454; --sand:#efe7df; --border:#e6dcd3; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; padding:18px; }
+    .wrap { max-width:780px; margin:0 auto; }
+    .serif { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
+    .header-card { background:var(--card); border:1px solid var(--border); border-radius:28px; padding:36px 28px; text-align:center; margin-bottom:20px; }
+    .loc-tag { display:inline-block; font-size:12px; letter-spacing:1.2px; text-transform:uppercase; color:var(--accent); font-weight:700; border-bottom:1px solid var(--accent); padding-bottom:3px; margin-bottom:16px; }
+    h1 { font-size:clamp(30px,5vw,44px); line-height:1.1; margin-bottom:12px; }
+    .sub { color:var(--muted); font-size:16px; max-width:540px; margin:0 auto 22px; }
+    .pills { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; }
+    .pill { background:var(--sand); color:var(--ink); font-size:13px; padding:6px 14px; border-radius:99px; font-weight:500; }
+    .quiz-card { background:var(--card); border:1px solid var(--border); border-radius:28px; padding:30px 26px; margin-bottom:20px; }
+    .steps-bar { display:flex; gap:8px; margin-bottom:22px; }
+    .step-dot { flex:1; height:4px; background:var(--sand); border-radius:4px; transition:.3s; }
+    .step-dot.active { background:var(--accent); }
+    .step-pane { display:none; }
+    .step-pane.active { display:block; animation:fadeIn .25s ease; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(4px)} to{opacity:1;transform:none} }
+    .choice-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin:16px 0 22px; }
+    .choice { border:1px solid var(--border); border-radius:16px; padding:16px; cursor:pointer; transition:.2s; background:var(--bg); }
+    .choice.selected { border-color:var(--accent); background:#fdf6f8; box-shadow:0 0 0 1px var(--accent); }
+    .choice strong { display:block; font-size:15px; margin-bottom:4px; }
+    .choice span { font-size:13px; color:var(--muted); display:block; margin-bottom:8px; }
+    .choice b { color:var(--accent); font-size:16px; }
+    .time-chips { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 20px; }
+    .t-chip { padding:9px 16px; border:1px solid var(--border); border-radius:99px; font-size:13px; cursor:pointer; background:var(--bg); }
+    .t-chip.selected { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+    .btn-row { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:16px; }
+    .btn-main { background:var(--accent); color:#fff; border:none; padding:14px 28px; border-radius:99px; font-size:15px; font-weight:600; cursor:pointer; transition:.2s; }
+    .btn-main:hover { background:var(--accent-dark); }
+    .btn-back { background:transparent; border:1px solid var(--border); color:var(--muted); padding:13px 20px; border-radius:99px; font-size:14px; cursor:pointer; }
+    input[type="text"] { width:100%; padding:13px 16px; border:1px solid var(--border); border-radius:14px; font-size:15px; margin-bottom:12px; background:var(--bg); }
+    .editorial-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-bottom:20px; }
+    .ed-box { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:22px; }
+    .ed-box h3 { font-size:18px; margin-bottom:6px; }
+    .ed-box p { font-size:14px; color:var(--muted); }
+    .foot { text-align:center; font-size:12px; color:var(--muted); padding:16px; }
+    .foot a { color:var(--ink); font-weight:600; text-decoration:none; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="card">
-      <div class="hero">
-        <div class="avatar-box">АВ</div>
-        <div class="hero-info">
-          <div class="pill">Окошки на эту неделю • м. Петроградская</div>
-          <h1>Анна Волкова</h1>
-          <div class="role">Топ-мастер маникюра и Smart-педикюра • СПб</div>
-          <p class="bio">Принимаю в уютной студии на Большом проспекте П.С. (4 минуты от метро). Трёхэтапная стерилизация по СанПиН, вскрытие крафт-пакета при вас, 200+ оттенков гель-лаков.</p>
+  <div class="wrap">
+    <div class="header-card">
+      <div class="loc-tag">Санкт-Петербург • м. Петроградская</div>
+      <h1 class="serif">Анна Волкова — эстетика и здоровье ваших ногтей</h1>
+      <p class="sub">Приватный кабинет в 4 минутах от метро. Тонкое архитекторное покрытие без отслоек, японский глянец и трёхэтапная стерилизация по СанПиН.</p>
+      <div class="pills">
+        <span class="pill">Крафт-пакет вскрываю при вас</span>
+        <span class="pill">Носка 4+ недели</span>
+        <span class="pill">Палитра 210 оттенков</span>
+      </div>
+    </div>
+
+    <div class="quiz-card">
+      <div class="steps-bar">
+        <div class="step-dot active" id="dot1"></div>
+        <div class="step-dot" id="dot2"></div>
+        <div class="step-dot" id="dot3"></div>
+      </div>
+
+      <div class="step-pane active" id="step1">
+        <h2 class="serif" style="font-size:26px;">Шаг 1. Выберите базовую процедуру</h2>
+        <div class="choice-grid" id="baseChoices">
+          <div class="choice selected" data-price="2200" data-title="Маникюр + выравнивание + гель-лак">
+            <strong>Комплекс «Всё включено»</strong>
+            <span>Снятие, комби-маникюр, выравнивание базой, цвет</span>
+            <b>2 200 ₽</b>
+          </div>
+          <div class="choice" data-price="1500" data-title="Японский эко-маникюр P.Shine">
+            <strong>Японский маникюр</strong>
+            <span>Глубокое питание пластины пастой и пудрой, зеркальный блеск</span>
+            <b>1 500 ₽</b>
+          </div>
+          <div class="choice" data-price="2700" data-title="Smart-педикюр с покрытием">
+            <strong>Smart-педикюр</strong>
+            <span>Атравматичная обработка стоп дисками + гель-лак</span>
+            <b>2 700 ₽</b>
+          </div>
+        </div>
+        <div class="btn-row">
+          <span style="font-size:14px;color:var(--muted);">Выбрано: <b id="s1Price" style="color:var(--ink);">2 200 ₽</b></span>
+          <button type="button" class="btn-main" onclick="goStep(2)">Далее: уход и дизайн →</button>
         </div>
       </div>
-      <div class="badges">
-        <div class="badge">Стерильно 100%</div>
-        <div class="badge">Гарантия на сколы 14 дней</div>
-        <div class="badge">Носка 4+ недели</div>
-      </div>
-    </div>
 
-    <div class="card">
-      <h2>Соберите свой комплекс и узнайте цену</h2>
-      <div class="calc-grid" id="calcList">
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="2200" checked> Маникюр + выравнивание + гель-лак</span><span class="calc-price">2 200 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="400"> Укрепление твёрдым гелем / акригелем</span><span class="calc-price">400 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="500"> Дизайн (френч, втирка, стемпинг)</span><span class="calc-price">500 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="2700"> Smart-педикюр с обработкой стоп и покрытием</span><span class="calc-price">2 700 ₽</span></label>
-        <label class="calc-item"><span class="calc-left"><input type="checkbox" value="300"> Снятие чужого покрытия</span><span class="calc-price">300 ₽</span></label>
-      </div>
-      <div class="total-bar">
-        <span>Итого за визит:</span>
-        <span id="totalSum">2 200 ₽</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Популярные работы студии</h2>
-      <div class="works-grid">
-        <div class="work-card w1"><strong>Нюд + микрофренч</strong><span>Выравнивание базой Luxio • 1 ч 30 мин</span></div>
-        <div class="work-card w2"><strong>Укрепление + втирка</strong><span>Тонкий торец без отслоек • 1 ч 45 мин</span></div>
-        <div class="work-card w3"><strong>Smart-педикюр</strong><span>Гладкие пяточки + гель-лак • 1 ч 20 мин</span></div>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Отзывы постоянных клиенток</h2>
-      <div class="review">
-        <div class="review-head"><span>Екатерина М.</span><span>★★★★★</span></div>
-        <p>Хожу к Анне уже год — ни разу не было ни одной отслойки, даже когда уезжала в отпуск на 4 недели. Очень аккуратная работа с кутикулой!</p>
-      </div>
-      <div class="review">
-        <div class="review-head"><span>Марина Л.</span><span>★★★★★</span></div>
-        <p>Удобно, что на сайте сразу посчитала стоимость с укреплением и снятием, записалась за минуту без долгих переписок.</p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h2>Записаться онлайн</h2>
-      <form id="orderForm">
-        <div class="form-group">
-          <label>Ваше имя</label>
-          <input type="text" placeholder="Например, Анастасия" required>
+      <div class="step-pane" id="step2">
+        <h2 class="serif" style="font-size:26px;">Шаг 2. Добавить укрепление или дизайн?</h2>
+        <div class="choice-grid" id="extraChoices">
+          <div class="choice" data-price="400" data-title="Укрепление твёрдым гелем">
+            <strong>Укрепление гелем</strong>
+            <span>Для тонких и ослабленных ногтей, идеальный торец</span>
+            <b>+400 ₽</b>
+          </div>
+          <div class="choice" data-price="500" data-title="Дизайн (френч / втирка)">
+            <strong>Френч или втирка</strong>
+            <span>Микрофренч, жемчужная втирка или минимализм</span>
+            <b>+500 ₽</b>
+          </div>
+          <div class="choice" data-price="350" data-title="SPA-парафинотерапия рук">
+            <strong>Холодный парафин</strong>
+            <span>Интенсивное увлажнение кожи рук во время процедуры</span>
+            <b>+350 ₽</b>
+          </div>
         </div>
-        <div class="form-group">
-          <label>Телефон или Telegram</label>
-          <input type="text" placeholder="+7 (999) 000-00-00" required>
+        <div class="btn-row">
+          <button type="button" class="btn-back" onclick="goStep(1)">← Назад</button>
+          <button type="button" class="btn-main" onclick="goStep(3)">Выбрать время →</button>
         </div>
-        <div class="form-group">
-          <label>Удобный день и время</label>
-          <textarea rows="2" placeholder="Пятница после 17:00 или суббота утром"></textarea>
+      </div>
+
+      <div class="step-pane" id="step3">
+        <h2 class="serif" style="font-size:26px;">Шаг 3. Удобное время и контакт</h2>
+        <div class="time-chips" id="timeChips">
+          <div class="t-chip selected">Завтра • 11:00</div>
+          <div class="t-chip">Завтра • 15:30</div>
+          <div class="t-chip">Пятница • 18:30</div>
+          <div class="t-chip">Суббота • 12:00</div>
         </div>
-        <button type="submit">Забронировать время</button>
-        <div class="status" id="statusMsg">Заявка получена! Анна пришлёт свободные окошки в мессенджер в течение 10 минут.</div>
-      </form>
+        <form id="nailForm">
+          <input type="text" placeholder="Ваше имя" required>
+          <input type="text" placeholder="Telegram (@ник) или телефон" required>
+          <div style="background:var(--sand);padding:12px 16px;border-radius:14px;font-size:14px;margin-bottom:14px;" id="summaryText"></div>
+          <div class="btn-row">
+            <button type="button" class="btn-back" onclick="goStep(2)">← Назад</button>
+            <button type="submit" class="btn-main">Записаться на визит</button>
+          </div>
+          <div id="okNail" style="display:none;margin-top:12px;color:#15803d;font-weight:600;text-align:center;">Заявка отправлена! Анна подтвердит время в Telegram в течение 10 минут.</div>
+        </form>
+      </div>
     </div>
 
-    <a href="../" class="back-link">Сайт сделан на Web-Точка за 99 ₽</a>
+    <div class="editorial-grid">
+      <div class="ed-box">
+        <h3 class="serif">Безопасность</h3>
+        <p>Инструменты проходят дезинфекцию в УЗ-мойке и сухожар ГП-10 при 180°C. Индивидуальные пилки и бафы.</p>
+      </div>
+      <div class="ed-box">
+        <h3 class="serif">Отзыв • Екатерина М.</h3>
+        <p>«Хожу к Анне больше года — ни одного скола даже спустя 4 недели. Очень уютный кабинет рядом с метро».</p>
+      </div>
+    </div>
+
+    <div class="foot">Создано на <a href="../">Web-Точка</a> • Сайты-визитки с квизами от 49 ₽</div>
   </div>
 
   <script>
-    const checkboxes = document.querySelectorAll('#calcList input[type="checkbox"]');
-    const totalEl = document.getElementById('totalSum');
-    checkboxes.forEach(cb => cb.addEventListener('change', () => {
-      let sum = 0;
-      checkboxes.forEach(item => { if (item.checked) sum += Number(item.value); });
-      totalEl.textContent = sum.toLocaleString('ru-RU') + ' ₽';
+    let baseTitle='Маникюр + выравнивание + гель-лак', basePrice=2200, timeSlot='Завтра • 11:00';
+    document.querySelectorAll('#baseChoices .choice').forEach(el=>el.addEventListener('click',()=>{
+      document.querySelectorAll('#baseChoices .choice').forEach(x=>x.classList.remove('selected'));
+      el.classList.add('selected'); baseTitle=el.dataset.title; basePrice=+el.dataset.price;
+      document.getElementById('s1Price').textContent=basePrice.toLocaleString('ru-RU')+' ₽';
     }));
-
-    document.getElementById("orderForm").addEventListener("submit", function(e) {
-      e.preventDefault();
-      document.getElementById("statusMsg").style.display = "block";
-      this.reset();
-    });
+    document.querySelectorAll('#extraChoices .choice').forEach(el=>el.addEventListener('click',()=>el.classList.toggle('selected')));
+    document.querySelectorAll('#timeChips .t-chip').forEach(el=>el.addEventListener('click',()=>{
+      document.querySelectorAll('#timeChips .t-chip').forEach(x=>x.classList.remove('selected'));
+      el.classList.add('selected'); timeSlot=el.textContent; updateSummary();
+    }));
+    function updateSummary(){
+      let total=basePrice, extras=[];
+      document.querySelectorAll('#extraChoices .choice.selected').forEach(x=>{total+=+x.dataset.price;extras.push(x.dataset.title);});
+      document.getElementById('summaryText').innerHTML=`<b>Ваш визит:</b> ${baseTitle}${extras.length?' + '+extras.join(', '):''}<br><b>Время:</b> ${timeSlot} • <b>Итого: ${total.toLocaleString('ru-RU')} ₽</b>`;
+    }
+    function goStep(n){
+      document.querySelectorAll('.step-pane').forEach(p=>p.classList.remove('active'));
+      document.getElementById('step'+n).classList.add('active');
+      [1,2,3].forEach(i=>document.getElementById('dot'+i).classList.toggle('active',i<=n));
+      if(n===3) updateSummary();
+    }
+    document.getElementById('nailForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('okNail').style.display='block';e.target.reset();});
   </script>
 </body>
 </html>
