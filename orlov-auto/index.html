@@ -21,39 +21,7 @@
     "openingHours": "Mo-Su 00:00-23:59"
   }
   </script>
-  <style>
-    :root { --bg:#07090e; --panel:#10141f; --panel2:#171d2c; --text:#f8fafc; --muted:#8b95a5; --yellow:#facc15; --red:#ef4444; --border:#222a3d; }
-    * { box-sizing:border-box; margin:0; padding:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
-    body { background:var(--bg); color:var(--text); padding:16px; line-height:1.5; }
-    .wrap { max-width:820px; margin:0 auto; }
-    .top-bar { display:flex; justify-content:space-between; align-items:center; background:var(--panel); border:1px solid var(--border); padding:14px 20px; border-radius:16px; margin-bottom:16px; flex-wrap:wrap; gap:10px; }
-    .live { display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:#4ade80; }
-    .pulse { width:9px; height:9px; background:#22c55e; border-radius:50%; box-shadow:0 0 10px #22c55e; }
-    .hero { background:linear-gradient(145deg,#131927,#0b0f19); border:1px solid var(--border); border-radius:22px; padding:30px 24px; margin-bottom:16px; position:relative; overflow:hidden; }
-    .hero::after { content:"24/7"; position:absolute; right:20px; top:16px; font-size:54px; font-weight:900; color:rgba(250,204,21,0.06); pointer-events:none; }
-    h1 { font-size:clamp(26px,4.5vw,38px); font-weight:900; line-height:1.15; margin-bottom:10px; letter-spacing:-0.5px; }
-    h1 span { color:var(--yellow); }
-    .sub { color:var(--muted); font-size:15px; max-width:580px; margin-bottom:20px; }
-    .specs { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; }
-    .spec { background:rgba(255,255,255,0.03); border:1px solid var(--border); padding:12px 14px; border-radius:12px; font-size:13px; }
-    .spec b { display:block; color:var(--yellow); font-size:15px; margin-bottom:2px; }
-    .panel { background:var(--panel); border:1px solid var(--border); border-radius:22px; padding:24px; margin-bottom:16px; }
-    h2 { font-size:20px; font-weight:800; margin-bottom:14px; }
-    .seg-tabs { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:18px; }
-    .seg { background:var(--bg); border:1px solid var(--border); padding:12px 8px; border-radius:12px; text-align:center; cursor:pointer; font-size:13px; font-weight:700; color:var(--muted); transition:.15s; }
-    .seg.active { background:var(--yellow); color:#07090e; border-color:var(--yellow); }
-    .issue-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-bottom:18px; }
-    .issue { background:var(--bg); border:1px solid var(--border); padding:14px; border-radius:12px; cursor:pointer; transition:.15s; }
-    .issue.active { border-color:var(--yellow); background:rgba(250,204,21,0.07); }
-    .issue strong { display:block; font-size:14px; margin-bottom:3px; }
-    .issue span { font-size:12px; color:var(--muted); }
-    .result-strip { background:var(--panel2); border:1px solid rgba(250,204,21,0.3); border-radius:14px; padding:16px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
-    .res-price { font-size:32px; font-weight:900; color:var(--yellow); }
-    .btn-go { background:var(--yellow); color:#07090e; border:none; padding:14px 24px; border-radius:12px; font-size:15px; font-weight:800; cursor:pointer; }
-    input[type="text"], textarea { width:100%; padding:13px; border:1px solid var(--border); border-radius:12px; background:var(--bg); color:var(--text); font-size:14px; margin-bottom:10px; }
-    .foot { text-align:center; font-size:12px; color:var(--muted); padding:16px; }
-    .foot a { color:var(--yellow); text-decoration:none; font-weight:700; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="wrap">
@@ -111,25 +79,6 @@
     <div class="foot">Создано на <a href="../">Web-Точка</a> • Сайты для автоуслуг и мастеров от 49 ₽</div>
   </div>
 
-  <script>
-    let mult=1, base=1500, carName='Легковой (12V)', issueName='Сел аккумулятор (Прикурить)';
-    function updAuto(){
-      const res=Math.round((base*mult)/100)*100;
-      document.getElementById('autoPrice').textContent=res.toLocaleString('ru-RU')+' ₽';
-    }
-    document.querySelectorAll('#carTabs .seg').forEach(t=>t.addEventListener('click',()=>{
-      document.querySelectorAll('#carTabs .seg').forEach(x=>x.classList.remove('active'));
-      t.classList.add('active'); mult=+t.dataset.mult; carName=t.textContent; updAuto();
-    }));
-    document.querySelectorAll('#issueGrid .issue').forEach(el=>el.addEventListener('click',()=>{
-      document.querySelectorAll('#issueGrid .issue').forEach(x=>x.classList.remove('active'));
-      el.classList.add('active'); base=+el.dataset.base; issueName=el.querySelector('strong').textContent; updAuto();
-    }));
-    function fillAutoOrder(){
-      document.getElementById('autoTask').value=`Транспорт: ${carName} | Задача: ${issueName} | Расчёт: ${document.getElementById('autoPrice').textContent} | Адрес: `;
-      document.getElementById('order').scrollIntoView({behavior:'smooth'});
-    }
-    document.getElementById('autoForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('okAuto').style.display='block';e.target.reset();});
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
