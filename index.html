@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web-Точка — Сайты-визитки и мини-лендинги для мастеров и услуг</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --accent-hover: #0284c7; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 20px; }
+    .container { max-width: 820px; margin: 0 auto; }
+    header { text-align: center; padding: 50px 0 40px; }
+    .badge { display: inline-block; background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 14px; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 36px; line-height: 1.2; margin-bottom: 16px; }
+    .subtitle { color: var(--muted); font-size: 18px; max-width: 600px; margin: 0 auto 28px; }
+    .btn { display: inline-block; background: var(--accent); color: #0f172a; font-weight: 700; padding: 14px 28px; border-radius: 10px; text-decoration: none; transition: 0.2s; }
+    .btn:hover { background: var(--accent-hover); color: #fff; }
+    .section { margin-top: 50px; }
+    h2 { font-size: 24px; margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .card { background: var(--card); padding: 24px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.06); }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 15px; }
+    .price { font-size: 28px; font-weight: 800; margin: 12px 0; }
+    .demo-link { display: inline-block; margin-top: 12px; color: var(--accent); text-decoration: none; font-weight: 600; }
+    .demo-link:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 60px; padding: 20px; color: var(--muted); font-size: 14px; border-top: 1px solid rgba(255,255,255,0.08); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Web-Точка • Запуск за 24 часа</div>
+      <h1>Персональный сайт-визитка для мастеров и специалистов</h1>
+      <p class="subtitle">Удобная страница с вашими ценами, фото работ и кнопкой записи, которая отправляет заявки сразу вам в Telegram. Без абонентской платы за конструктор.</p>
+      <a href="#tariffs" class="btn">Выбрать формат</a>
+    </header>
+
+    <section class="section">
+      <h2>Зачем мастеру своя страница</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Удобно кидать клиентам</h3>
+          <p>Одна короткая ссылка вместо десятка сообщений с ценами и фотографиями в мессенджере.</p>
+        </div>
+        <div class="card">
+          <h3>Заявки сразу в Telegram</h3>
+          <p>Клиент выбирает услугу, оставляет телефон — заявка мгновенно приходит вам в личку.</p>
+        </div>
+        <div class="card">
+          <h3>Быстро открывается</h3>
+          <p>Адаптировано под смартфоны, работает без тормозов и лишней рекламы конкурентов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Примеры работ</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Мастер по ремонту и электрике</h3>
+          <p>Прайс-лист на основные работы, блок преимуществ и форма быстрого вызова мастера.</p>
+          <a href="./demo-master/" class="demo-link">Открыть демо-сайт →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tariffs">
+      <h2>Стоимость</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Старт под ключ</h3>
+          <div class="price">2 000 ₽</div>
+          <p>Сборка страницы по вашим фото и прайсу, подключение уведомлений в Telegram, размещение в сети.</p>
+        </div>
+        <div class="card">
+          <h3>Под ключ + Поддержка</h3>
+          <div class="price">500 ₽ / мес</div>
+          <p>Регулярное обновление цен, добавление новых фотографий работ и привязка вашего личного домена.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026–2027 Web-Точка. Создание персональных мини-лендингов.
+    </footer>
+  </div>
+</body>
+</html>
