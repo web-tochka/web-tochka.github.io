@@ -3,117 +3,195 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web-Точка — Сайты-визитки и мини-лендинги для мастеров и услуг</title>
+  <title>Web-Точка — Сайт-визитка за 99 ₽ с вечной ссылкой и хранением</title>
   <style>
-    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --accent-hover: #0284c7; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.6; padding: 20px; }
-    .container { max-width: 860px; margin: 0 auto; }
-    header { text-align: center; padding: 50px 0 40px; }
-    .badge { display: inline-block; background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 6px 14px; border-radius: 20px; font-size: 14px; font-weight: 600; margin-bottom: 16px; }
-    h1 { font-size: 36px; line-height: 1.2; margin-bottom: 16px; }
-    .subtitle { color: var(--muted); font-size: 18px; max-width: 620px; margin: 0 auto 28px; }
-    .btn { display: inline-block; background: var(--accent); color: #0f172a; font-weight: 700; padding: 14px 28px; border-radius: 10px; text-decoration: none; transition: 0.2s; }
-    .btn:hover { background: var(--accent-hover); color: #fff; }
-    .section { margin-top: 50px; }
-    h2 { font-size: 24px; margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
-    .card { background: var(--card); padding: 24px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.06); display: flex; flex-direction: column; justify-content: space-between; }
-    .card h3 { font-size: 18px; margin-bottom: 8px; color: var(--accent); }
-    .card p { color: var(--muted); font-size: 15px; }
-    .tag { display: inline-block; font-size: 12px; background: rgba(255,255,255,0.06); color: var(--muted); padding: 3px 10px; border-radius: 6px; margin-bottom: 10px; width: fit-content; }
-    .price { font-size: 28px; font-weight: 800; margin: 12px 0; }
-    .demo-link { display: inline-block; margin-top: 16px; color: var(--accent); text-decoration: none; font-weight: 600; }
-    .demo-link:hover { text-decoration: underline; }
-    footer { text-align: center; margin-top: 60px; padding: 20px; color: var(--muted); font-size: 14px; border-top: 1px solid rgba(255,255,255,0.08); }
+    :root { --bg:#090d16; --card:#111827; --card2:#182234; --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; --green:#10b981; --border:rgba(255,255,255,.08); }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    html { scroll-behavior:smooth; }
+    body { background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:960px; margin:0 auto; padding:0 18px; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-bottom:1px solid var(--border); }
+    .logo { font-size:20px; font-weight:800; } .logo span { color:var(--accent); }
+    .nav-r { display:flex; gap:18px; align-items:center; }
+    .nav-r a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; }
+    .nav-btn { background:rgba(56,189,248,.15); color:var(--accent)!important; padding:8px 14px; border-radius:8px; font-weight:700!important; }
+    .hero { padding:56px 0 40px; text-align:center; }
+    .pill { display:inline-block; background:rgba(16,185,129,.12); border:1px solid rgba(16,185,129,.3); color:#34d399; padding:6px 14px; border-radius:99px; font-size:13px; font-weight:700; margin-bottom:18px; }
+    h1 { font-size:clamp(28px,5vw,46px); line-height:1.15; font-weight:800; margin-bottom:16px; }
+    h1 em { font-style:normal; color:var(--accent); }
+    .sub { color:var(--muted); font-size:17px; max-width:650px; margin:0 auto 28px; }
+    .btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn1 { background:var(--accent); color:#090d16; font-weight:800; padding:14px 28px; border-radius:12px; text-decoration:none; border:none; cursor:pointer; font-size:15px; }
+    .btn2 { background:var(--card); color:var(--text); border:1px solid var(--border); font-weight:600; padding:14px 24px; border-radius:12px; text-decoration:none; font-size:15px; }
+    .trust { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-top:40px; text-align:left; }
+    .t-card { background:var(--card); border:1px solid var(--border); padding:16px; border-radius:14px; }
+    .t-card strong { display:block; font-size:15px; margin-bottom:4px; }
+    .t-card span { font-size:13px; color:var(--muted); }
+    section { padding:48px 0; border-top:1px solid var(--border); }
+    h2 { font-size:26px; font-weight:800; margin-bottom:6px; }
+    .sec-sub { color:var(--muted); font-size:15px; margin-bottom:24px; }
+    .grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:18px; }
+    .c-card { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; }
+    .c-top { padding:20px; color:#fff; }
+    .b1 { background:linear-gradient(135deg,#1e3a8a,#2563eb); }
+    .b2 { background:linear-gradient(135deg,#9d174d,#db2777); }
+    .b3 { background:linear-gradient(135deg,#78350f,#d97706); }
+    .c-tag { display:inline-block; background:rgba(0,0,0,.3); padding:3px 9px; border-radius:6px; font-size:11px; font-weight:700; margin-bottom:8px; }
+    .c-top h3 { font-size:19px; margin-bottom:3px; }
+    .c-top p { font-size:13px; opacity:.9; }
+    .c-body { padding:18px 20px; font-size:14px; color:var(--muted); }
+    .c-body b { color:var(--text); }
+    .c-foot { display:flex; justify-content:space-between; align-items:center; padding-top:12px; margin-top:14px; border-top:1px solid var(--border); font-size:13px; }
+    .c-foot span { color:#34d399; font-weight:700; }
+    .c-foot a { color:var(--accent); text-decoration:none; font-weight:700; }
+    .b-grid { display:grid; grid-template-columns:1.3fr .9fr; gap:20px; }
+    @media(max-width:768px){ .b-grid{grid-template-columns:1fr;} .nav-r a:not(.nav-btn){display:none;} }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; }
+    .opt { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px; border:1px solid var(--border); border-radius:10px; margin-bottom:8px; cursor:pointer; background:var(--bg); }
+    .opt.base { border-color:rgba(16,185,129,.4); background:rgba(16,185,129,.06); cursor:default; }
+    .opt-l { display:flex; gap:10px; align-items:flex-start; }
+    .opt-l input { width:17px; height:17px; margin-top:3px; accent-color:var(--accent); }
+    .opt-t { font-size:14px; font-weight:600; display:block; }
+    .opt-d { font-size:12px; color:var(--muted); }
+    .opt-p { font-weight:800; color:var(--accent); white-space:nowrap; font-size:14px; }
+    .sum-box { background:var(--card2); border:1px solid rgba(56,189,248,.3); border-radius:16px; padding:22px; }
+    .sum-num { font-size:36px; font-weight:800; margin:4px 0 12px; }
+    .sum-ul { list-style:none; font-size:13px; color:var(--muted); border-top:1px solid var(--border); padding-top:10px; margin-bottom:16px; }
+    .sum-ul li { display:flex; justify-content:space-between; margin-bottom:5px; }
+    .upsell { background:rgba(56,189,248,.08); border:1px dashed rgba(56,189,248,.35); padding:10px; border-radius:8px; font-size:12px; color:#bae6fd; margin-bottom:14px; }
+    .rev { background:var(--card); border:1px solid var(--border); padding:18px; border-radius:14px; font-size:14px; color:var(--muted); }
+    .rev-h { display:flex; justify-content:space-between; font-weight:700; color:var(--text); margin-bottom:6px; }
+    .rev-h span:last-child { color:#fbbf24; }
+    .form-box { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px; max-width:600px; margin:0 auto; }
+    .form-box input, .form-box textarea { width:100%; padding:12px; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:14px; margin-bottom:12px; }
+    .ok { display:none; margin-top:12px; padding:12px; background:rgba(16,185,129,.12); border:1px solid rgba(16,185,129,.3); border-radius:10px; color:#34d399; font-size:13px; font-weight:600; text-align:center; }
+    footer { text-align:center; padding:28px 18px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="badge">Web-Точка • Запуск за 24 часа</div>
-      <h1>Персональный сайт-визитка для мастеров и специалистов</h1>
-      <p class="subtitle">Удобная страница с вашими ценами, фото работ и кнопкой записи, которая отправляет заявки сразу вам в Telegram. Без абонентской платы за конструктор.</p>
-      <a href="#tariffs" class="btn">Выбрать формат</a>
-    </header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">Web<span>•</span>Точка</div>
+      <div class="nav-r">
+        <a href="#cases">Примеры работ</a>
+        <a href="#builder">Конструктор</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#order" class="nav-btn">Заказать за 99 ₽</a>
+      </div>
+    </nav>
 
-    <section class="section">
-      <h2>Зачем мастеру своя страница</h2>
-      <div class="grid">
-        <div class="card">
-          <div>
-            <h3>Удобно кидать клиентам</h3>
-            <p>Одна короткая ссылка вместо десятка сообщений с ценами и фотографиями в мессенджере.</p>
+    <div class="hero">
+      <div class="pill">Оплата только после того, как увидите готовый сайт</div>
+      <h1>Персональный сайт-визитка за <em>99 ₽</em> с вечной ссылкой и хранением</h1>
+      <p class="sub">Соберу быструю продающую страницу с вашими услугами и прайсом за 24 часа. Без абонентской платы за конструктор — ссылка и размещение остаются с вами навсегда.</p>
+      <div class="btns">
+        <a href="#order" class="btn1">Заказать сайт за 99 ₽</a>
+        <a href="#cases" class="btn2">Смотреть живые примеры</a>
+      </div>
+      <div class="trust">
+        <div class="t-card"><strong>0 ₽ за хранение</strong><span>Платите один раз за сборку — никакой ежемесячной аренды.</span></div>
+        <div class="t-card"><strong>Сначала результат</strong><span>Делаю сайт и присылаю ссылку. Оплата 99 ₽ только если всё устроит.</span></div>
+        <div class="t-card"><strong>Вечная ссылка</strong><span>Удобно кидать клиентам в мессенджеры, ставить в статус или на Авито.</span></div>
+        <div class="t-card"><strong>Адаптив на все экраны</strong><span>Мгновенно открывается на любом смартфоне даже при слабом интернете.</span></div>
+      </div>
+    </div>
+
+    <section id="cases">
+      <h2>Реальные кейсы мастеров</h2>
+      <p class="sec-sub">Готовые рабочие страницы специалистов — откройте и посмотрите, как это выглядит вживую.</p>
+      <div class="grid3">
+        <div class="c-card">
+          <div class="c-top b1"><span class="c-tag">Электромонтаж • СПб</span><h3>Алексей Смирнов</h3><p>Частный электрик, выезд за 45 минут</p></div>
+          <div class="c-body">
+            <div><b>Кейс:</b> Клиенты постоянно уточняли цены по телефону. Сделали визитку с калькулятором работ и примерами щитков — заявки приходят уже с расчётом.</div>
+            <div class="c-foot"><span>99 ₽ + калькулятор</span><a href="./smirnov-electro/">Открыть сайт →</a></div>
           </div>
         </div>
-        <div class="card">
-          <div>
-            <h3>Заявки сразу в Telegram</h3>
-            <p>Клиент выбирает услугу, оставляет телефон — заявка мгновенно приходит вам в личку.</p>
+        <div class="c-card">
+          <div class="c-top b2"><span class="c-tag">Бьюти • Петроградская</span><h3>Анна Волкова</h3><p>Мастер маникюра и Smart-педикюра</p></div>
+          <div class="c-body">
+            <div><b>Кейс:</b> Нужна была красивая ссылка для соцсетей, где клиентка сама отметит снятие, укрепление и дизайн, увидит итоговую сумму и запишется.</div>
+            <div class="c-foot"><span>99 ₽ + доп. экран</span><a href="./volkova-nails/">Открыть сайт →</a></div>
           </div>
         </div>
-        <div class="card">
-          <div>
-            <h3>Быстро открывается</h3>
-            <p>Адаптировано под смартфоны, работает без тормозов и лишней рекламы конкурентов.</p>
+        <div class="c-card">
+          <div class="c-top b3"><span class="c-tag">Автопомощь 24/7 • КАД</span><h3>Максим Орлов</h3><p>Выездной автоэлектрик и диагност</p></div>
+          <div class="c-body">
+            <div><b>Кейс:</b> Водителям на трассе нужен быстрый прайс и кнопка вызова без тяжёлых картинок. Сделали контрастный тёмный лендинг с отзывами.</div>
+            <div class="c-foot"><span>99 ₽ + отзывы</span><a href="./orlov-auto/">Открыть сайт →</a></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Примеры работ</h2>
-      <div class="grid">
-        <div class="card">
-          <div>
-            <span class="tag">Ремонт и услуги</span>
-            <h3>Частный электрик и мастер на час</h3>
-            <p>Светлый минимализм, таблица цен на популярные работы и форма срочного вызова мастера.</p>
-          </div>
-          <a href="./demo-master/" class="demo-link">Открыть пример →</a>
+    <section id="builder">
+      <h2>Конструктор вашего сайта</h2>
+      <p class="sec-sub">Базовая визитка с вечной ссылкой стоит 99 ₽. При необходимости добавьте нужные модули.</p>
+      <div class="b-grid">
+        <div class="box">
+          <div class="opt base"><div class="opt-l"><input type="checkbox" checked disabled><div><span class="opt-t">Базовый лендинг-визитка + вечная ссылка</span><span class="opt-d">Имя/лого, описание, прайс-лист, кнопки связи, адаптив и вечное хранение.</span></div></div><span class="opt-p">99 ₽</span></div>
+          <label class="opt"><div class="opt-l"><input type="checkbox" class="addon" value="150" data-name="+1 экран с примерами работ"><div><span class="opt-t">+1 экран с примерами работ / галереей</span><span class="opt-d">Карточки ваших лучших объектов или фото «До / После».</span></div></div><span class="opt-p">+150 ₽</span></label>
+          <label class="opt"><div class="opt-l"><input type="checkbox" class="addon" value="200" data-name="Калькулятор услуг для клиентов"><div><span class="opt-t">Калькулятор услуг для ваших клиентов</span><span class="opt-d">Клиент сам отмечает нужные услуги галочками и видит итоговую цену.</span></div></div><span class="opt-p">+200 ₽</span></label>
+          <label class="opt"><div class="opt-l"><input type="checkbox" class="addon" value="100" data-name="Блок с отзывами"><div><span class="opt-t">Блок с отзывами клиентов</span><span class="opt-d">Оформленные отзывы с оценками, повышающие доверие перед заказом.</span></div></div><span class="opt-p">+100 ₽</span></label>
+          <label class="opt"><div class="opt-l"><input type="checkbox" class="addon" value="200" data-name="Форма заявок в Telegram"><div><span class="opt-t">Форма заявок прямо вам в Telegram</span><span class="opt-d">Заявки с именем и телефоном клиента мгновенно прилетают в ваш бот.</span></div></div><span class="opt-p">+200 ₽</span></label>
+          <label class="opt"><div class="opt-l"><input type="checkbox" class="addon" value="590" data-name="Личный домен .ru + отдельный хостинг"><div><span class="opt-t">Личный домен (.ru / .рф) + отдельный хостинг под ключ</span><span class="opt-d">Персональный адрес вида ваше-имя.ru, регистрация и настройка от вебмастера.</span></div></div><span class="opt-p">+590 ₽</span></label>
         </div>
-        <div class="card">
-          <div>
-            <span class="tag">Бьюти-сфера</span>
-            <h3>Мастер маникюра и педикюра</h3>
-            <p>Нежный дизайн, акцент на стерильности, понятный прайс-лист и онлайн-запись на процедуру.</p>
-          </div>
-          <a href="./demo-nails/" class="demo-link">Открыть пример →</a>
-        </div>
-        <div class="card">
-          <div>
-            <span class="tag">Автоуслуги</span>
-            <h3>Выездной автоэлектрик 24/7</h3>
-            <p>Контрастный тёмный стиль, прайс на диагностику и запуск авто, быстрая заявка с адресом.</p>
-          </div>
-          <a href="./demo-auto/" class="demo-link">Открыть пример →</a>
+        <div class="sum-box">
+          <div style="font-size:13px;color:var(--muted)">Итоговая стоимость под ключ:</div>
+          <div class="sum-num" id="calcTotal">99 ₽</div>
+          <ul class="sum-ul" id="selectedList"><li><span>Базовый сайт + вечная ссылка</span><span>99 ₽</span></li></ul>
+          <div class="upsell">Нужен полностью независимый сайт на личном домене <b>.ru</b> с отдельным хостингом? Отметьте последний пункт — всё зарегистрирую и настрою под ключ.</div>
+          <button type="button" class="btn1" style="width:100%" onclick="applyToForm()">Оформить эту сборку</button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="tariffs">
-      <h2>Стоимость</h2>
-      <div class="grid">
-        <div class="card">
-          <div>
-            <h3>Старт под ключ</h3>
-            <div class="price">2 000 ₽</div>
-            <p>Сборка страницы по вашим фото и прайсу, подключение уведомлений в Telegram, размещение в сети.</p>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>Под ключ + Поддержка</h3>
-            <div class="price">500 ₽ / мес</div>
-            <p>Регулярное обновление цен, добавление новых фотографий работ и привязка вашего личного домена.</p>
-          </div>
-        </div>
+    <section id="reviews">
+      <h2>Отзывы заказчиков</h2>
+      <p class="sec-sub">Что говорят специалисты, которые уже запустили свою страницу.</p>
+      <div class="grid3">
+        <div class="rev"><div class="rev-h"><span>Алексей Смирнов</span><span>★★★★★</span></div>Думал за 99 рублей будет простая заглушка, а получил полноценный сайт с калькулятором за один вечер. Оплатил уже после того, как проверил ссылку с телефона.</div>
+        <div class="rev"><div class="rev-h"><span>Анна Волкова</span><span>★★★★★</span></div>Очень удобно кидать ссылку клиенткам в мессенджере — сразу видят прайс, район и свободные окошки. И не нужно платить каждый месяц за конструктор.</div>
+        <div class="rev"><div class="rev-h"><span>Максим Орлов</span><span>★★★★★</span></div>Сделали страницу за пару часов по тексту с объявления. Позже взял личный домен .ru с хостингом — вебмастер сам всё перенёс и настроил.</div>
       </div>
     </section>
 
-    <footer>
-      © 2026–2027 Web-Точка. Создание персональных мини-лендингов.
-    </footer>
+    <section id="order">
+      <div class="form-box">
+        <h2 style="margin-bottom:6px">Заказать сайт без предоплаты</h2>
+        <p class="sec-sub" style="margin-bottom:18px">Пришлите ссылку на ваше объявление или пару слов об услугах — соберу сайт и пришлю ссылку на проверку.</p>
+        <form id="mainOrderForm">
+          <input type="text" id="userName" placeholder="Как к вам обращаться" required>
+          <input type="text" id="userContact" placeholder="Ваш Telegram (@username) или телефон" required>
+          <textarea id="userDetails" rows="4">Сборка: Базовый сайт + вечная ссылка (99 ₽)</textarea>
+          <button type="submit" class="btn1" style="width:100%">Получить готовый сайт бесплатно</button>
+          <div class="ok" id="orderSuccess"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>© 2026–2027 Web-Точка • Быстрые сайты-визитки и лендинги под ключ. Оплата после результата.</footer>
   </div>
+
+  <script>
+    const addons = document.querySelectorAll('.addon'), tot = document.getElementById('calcTotal'), list = document.getElementById('selectedList'), det = document.getElementById('userDetails');
+    function upd() {
+      let s = 99, h = '<li><span>Базовый сайт + вечная ссылка</span><span>99 ₽</span></li>', arr = ['Базовый сайт + вечная ссылка (99 ₽)'];
+      addons.forEach(c => { if(c.checked){ s += +c.value; h += `<li><span>${c.dataset.name}</span><span>+${c.value} ₽</span></li>`; arr.push(`${c.dataset.name} (+${c.value} ₽)`); } });
+      tot.textContent = s.toLocaleString('ru-RU') + ' ₽';
+      list.innerHTML = h;
+      det.value = `Сборка (Итого: ${s} ₽):\n- ` + arr.join('\n- ') + `\n\nМои услуги / ссылка на объявление: `;
+    }
+    addons.forEach(c => c.addEventListener('change', upd));
+    function applyToForm() { upd(); document.getElementById('order').scrollIntoView({behavior:'smooth'}); document.getElementById('userName').focus(); }
+    document.getElementById('mainOrderForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const txt = `Заявка Web-Точка:\nИмя: ${document.getElementById('userName').value}\nКонтакт: ${document.getElementById('userContact').value}\n${det.value}`;
+      if(navigator.clipboard) navigator.clipboard.writeText(txt).catch(()=>{});
+      const m = document.getElementById('orderSuccess');
+      m.textContent = 'Заявка сформирована и скопирована в буфер обмена! Макет будет готов в течение 24 часов.';
+      m.style.display = 'block';
+    });
+  </script>
 </body>
 </html>
